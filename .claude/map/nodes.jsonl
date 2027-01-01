@@ -1,0 +1,2 @@
+{"id": "G-MAIN", "kind": "goal", "title": "Keep this project working and maintainable"}
+{"id": "IK-0102-DEPS", "kind": "decision", "title": "Refresh library versions within their current major versions", "why": "Routine refresh on 2 Jan 2027; major upgrades are left for a tested change", "serves": ["G-MAIN"], "triggered_by": ["G-MAIN"], "status": "open", "date": "2027-01-02", "links": {"files": ["package-lock.json"], "commits": ["7af0c5b"]}, "verified": "lock file consistency checked with a dry run; app not built or tested"}
